@@ -1,43 +1,43 @@
 """Taste of Home: One Line, One Trick.
 
-Drafts considered against the judge brief (mouth-watering first,
-then humour that grows out of the cooking, then one specific,
-doable trick; one natural utterance naming dish and trick):
+The brief, in priority order: mouth-watering first, humour that
+grows out of the cooking second, then one specific, doable trick —
+all in one natural utterance naming the dish and the trick.
 
-1. "Grandma's tomato-egg noodles: fry the eggs in smoking oil till
-   the edges lace and crisp, then drown them in sweet-sour tomato
-   juice — she called the burnt bits 'flavour' and we fought for
-   them."
-   Vivid and homely, but the trick blurs into two moves (fry, then
-   drown), and "burnt" slightly fights the mouth-watering read.
+Drafts weighed against that order:
 
-2. "Mum's chicken soup tastes like home because she simmers it
-   with a whole onion she refuses to chop ('tears are seasoning')
-   until the broth turns golden and the chicken sighs off the
-   bone."
-   The clearest single trick and a warm joke, but soup reads cosy
-   rather than craveable — no crust, sizzle or ooze to picture.
+1. Tomato-egg noodles, eggs fried in smoking oil till the edges
+   lace, then drowned in sweet-sour tomato juice. Homely and vivid,
+   but that is two moves, not one trick, and the joke about fighting
+   over the "burnt bits" slightly fights the appetite read.
 
-3. "Dad's grilled cheese: butter the bread, not the pan, press it
-   with the chipped mug until the crust shatters and cheddar oozes
-   out to fry into lacy crisps — he eats the first one 'to check
-   for poison.'"
-   The most mouth-watering (shattering crust, oozing cheese, lacy
-   crisps) and the funniest, but at 200 characters it leaves no
-   room for the trailing newline, and pressing with the mug makes
-   it two tricks instead of one.
+2. Mum's chicken soup simmered with a whole unchopped onion
+   ("tears are seasoning"). The cleanest single trick and a warm
+   joke, but soup reads cosy rather than craveable: no crust,
+   sizzle or ooze for the reader to picture.
 
-Draft 3 wins on the brief's first two criteria. Revision: drop the
-mug-press so the one trick is unmistakable — butter the bread, not
-the pan — and spend the saved characters on appetite ("golden",
-"molten", "salty") while keeping the poison-check punchline, which
-grows straight out of Dad cooking. Final line: 186 characters,
-187 with the newline the program writes, inside the 1-200 gate.
+3. Dad's grilled cheese, buttering the bread instead of the pan.
+   The most craveable of the three — shattering crust, molten
+   cheese escaping to fry into lacy frills — and the funniest,
+   because the punchline (Dad eating the first one "to check for
+   poison") is exactly what a dad who cooks would say.
+
+Sharpening draft 3: name the bread. "Sourdough" earns its ten
+characters three ways — its tang cuts the richness, its sturdy
+crust is what can actually shatter, and it makes the dish a
+specific family's sandwich rather than any grilled cheese. The
+trick stays single and unmistakable (butter the bread, not the
+pan), the verbs do the appetite work ("shatters", "oozes out to
+fry"), and "frills" replaces the flatter "edges" for the cheese
+that escapes and crisps. A test read also restored "one" after
+"the first" so the punchline lands as natural speech. Final
+line: 190 characters, 191 with the trailing newline written
+below — inside the 1-200 gate.
 """
 
 import os
 
-LINE = "Dad's grilled cheese: butter the bread, not the pan, so the golden crust fries shatter-crisp and molten cheddar oozes into lacy salty edges — he eats the first one 'to check for poison.'"
+LINE = "Dad's sourdough grilled cheese: butter the bread, not the pan, so the crust shatters and molten cheddar oozes out to fry into lacy salty frills — he eats the first one 'to check for poison.'"
 
 
 def main() -> None:
